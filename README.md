@@ -29,7 +29,7 @@ A clean, dark-themed machine learning dashboard to detect credit card fraud usin
   <img src="assets/screenshots/PCA_scatter.png" width="45%" alt="PCA Scatter Plot"/>
   &nbsp;
   <img src="assets/screenshots/Confusionmatrix.png" width="45%"
-  height="90" alt="Confusion Matrix"/>
+  alt="Confusion Matrix"/>
 </p>
 
 <p align="center">
